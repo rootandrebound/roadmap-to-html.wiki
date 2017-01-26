@@ -8,7 +8,7 @@ The Roadmap to Reentry is a rich body of information that increases access to ju
 
 ## Who we are
 
-This is a project of [Root & Rebound](http://www.rootandrebound.org/) with help from various volunteers including people from [Code for San Francisco](http://codeforsanfrancisco.org/) and [Optimizely](https://www.optimizely.com/). [Ben Golder](https://github.com/bengolder) is the point person for coordinating this project.
+This is a project of [Root & Rebound](http://www.rootandrebound.org/) with help from people at [Code for San Francisco](http://codeforsanfrancisco.org/), [Optimizely](https://www.optimizely.com/), and other volunteers. [Ben Golder](https://github.com/bengolder) is the point person for coordinating this project.
 
 ## How you can help
 
