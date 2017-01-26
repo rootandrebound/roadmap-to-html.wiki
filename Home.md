@@ -17,3 +17,12 @@ This is a project of [Root & Rebound](http://www.rootandrebound.org/) with help 
 - Help us figure out the easiest way to add a usable **front-end search** function.
 - Help us look for opportunities to improve our **HTML** to make it **more accessible and semantically correct**.
 
+## Contributors
+
+- [Romain Séguy](@romseguy)
+- [Takeshi Young](@ihsekat)
+- [Jessica Chong](@jessicalc)
+- [Andrew Delikat](@delikat)
+- Sonja Tonnesen
+- [Aiasha Khalid](@Aiasha)
+- [Ben Golder](@bengolder)
