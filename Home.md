@@ -19,10 +19,10 @@ This is a project of [Root & Rebound](http://www.rootandrebound.org/) with help 
 
 ## Contributors
 
-- [Romain Séguy](@romseguy)
-- [Takeshi Young](@ihsekat)
-- [Jessica Chong](@jessicalc)
-- [Andrew Delikat](@delikat)
+- [Romain Séguy](https://github.com/romseguy)
+- [Takeshi Young](https://github.com/ihsekat)
+- [Jessica Chong](https://github.com/jessicalc)
+- [Andrew Delikat](https://github.com/delikat)
 - Sonja Tonnesen
-- [Aiasha Khalid](@Aiasha)
-- [Ben Golder](@bengolder)
+- [Aiasha Khalid](https://github.com/Aiasha)
+- [Ben Golder](https://github.com/bengolder)
