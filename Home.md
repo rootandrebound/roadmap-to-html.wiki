@@ -4,7 +4,7 @@ The goal of this project is to convert a [big word document](https://objects-us-
 
 ## Why
 
-The Roadmap to Reentry is a rich body of information that increases access to justice and opportunity for people in reentry from prison and jail, and to educate and empower those who support them. It's stuck in PDF form, and should be usable and searchable on the web.
+The [Roadmap to Reentry](http://www.rootandrebound.org/roadmap-to-reentry-guide) is a rich body of information that increases access to justice and opportunity for people in reentry from prison and jail, and to educate and empower those who support them. It's stuck in PDF form, and should be usable and searchable on the web.
 
 ## Who we are
 
