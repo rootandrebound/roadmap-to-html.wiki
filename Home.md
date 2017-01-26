@@ -1,4 +1,4 @@
-# Welcome to the roadmap-to-html wiki!
+# roadmap-to-html
 
 The goal of this project is to convert a [big word document](https://objects-us-west-1.dream.io/roadmapguide/RoadmapGuide-2016.pdf) into a well-organized static website. It is a mishmash of Node, Python, and great heaping spoonfuls of HTML.
 
