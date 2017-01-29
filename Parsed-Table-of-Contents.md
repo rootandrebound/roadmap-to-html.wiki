@@ -1,4 +1,4 @@
-Below is a content structure parsed from the table of contents sections of all chapters.
+Below is a content hierarchy parsed from the table of contents sections of all chapters.
 
 ```
    0·   I. INTRODUCTION	27
